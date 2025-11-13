@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Judy ITQ\\TERCER SEMESTRE\\5. DISE\u00D1O WEB 2\\DesarrolloWeb2\\FormularioWebASP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8920916-0500-4114-8010-7B6864272E8A}|FormularioWebASP\\FormularioWebASP.csproj|f:\\judy itq\\tercer semestre\\5. dise\u00F1o web 2\\desarrolloweb2\\formulariowebasp\\formulariowebasp\\formulario.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8920916-0500-4114-8010-7B6864272E8A}|FormularioWebASP\\FormularioWebASP.csproj|solutionrelative:formulariowebasp\\formulario.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8920916-0500-4114-8010-7B6864272E8A}|FormularioWebASP\\FormularioWebASP.csproj|f:\\judy itq\\tercer semestre\\5. dise\u00F1o web 2\\desarrolloweb2\\formulariowebasp\\formulariowebasp\\formulario.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A8920916-0500-4114-8010-7B6864272E8A}|FormularioWebASP\\FormularioWebASP.csproj|solutionrelative:formulariowebasp\\formulario.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Formulario.aspx.cs",
+              "DocumentMoniker": "F:\\Judy ITQ\\TERCER SEMESTRE\\5. DISE\u00D1O WEB 2\\DesarrolloWeb2\\FormularioWebASP\\FormularioWebASP\\Formulario.aspx.cs",
+              "RelativeDocumentMoniker": "FormularioWebASP\\Formulario.aspx.cs",
+              "ToolTip": "F:\\Judy ITQ\\TERCER SEMESTRE\\5. DISE\u00D1O WEB 2\\DesarrolloWeb2\\FormularioWebASP\\FormularioWebASP\\Formulario.aspx.cs",
+              "RelativeToolTip": "FormularioWebASP\\Formulario.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T02:01:56.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Formulario.aspx",
+              "DocumentMoniker": "F:\\Judy ITQ\\TERCER SEMESTRE\\5. DISE\u00D1O WEB 2\\DesarrolloWeb2\\FormularioWebASP\\FormularioWebASP\\Formulario.aspx",
+              "RelativeDocumentMoniker": "FormularioWebASP\\Formulario.aspx",
+              "ToolTip": "F:\\Judy ITQ\\TERCER SEMESTRE\\5. DISE\u00D1O WEB 2\\DesarrolloWeb2\\FormularioWebASP\\FormularioWebASP\\Formulario.aspx",
+              "RelativeToolTip": "FormularioWebASP\\Formulario.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-11T01:54:17.952Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
